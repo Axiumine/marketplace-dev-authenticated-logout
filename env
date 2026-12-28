@@ -43,9 +43,7 @@ REDIS_CONNECT_TIMEOUT=30000
 # marketplace-user's cachePolicy must already match both names.
 REFRESH_COOKIE_HOST_PREFIX=migrate
 
-
 NODE_ENV=development
-
 
 UPLOAD_DIR=/media/xxx
 
@@ -67,10 +65,3 @@ KEYGRIP_KEK="xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
 # Optional: an empty or missing DSN leaves the Sentry SDK inert and the service still boots.
 # Deliberately absent from REQUIRED_ENV_VARS in src/index.mts — do not add it back.
 DSN="https://xxxxxxxxxxxxxx@bugsink.lan/1"
-
-
-# ── Qodana Ultimate Plus ──────────────────────────────────────────────────────
-# Project token from https://qodana.cloud (project settings → token).
-# Required by the local pre-merge gate to run the paid `jetbrains/qodana-js:2026.2`
-# linter and to enable coverage / license-audit / taint inspections.
-QODANA_TOKEN=
